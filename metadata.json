@@ -1,0 +1,5 @@
+{
+  "name": "Hemeroteca Histórica AI TESIS",
+  "description": "Una aplicación para crear y gestionar una base de datos de artículos de prensa histórica, con la capacidad de analizar y extraer información automáticamente utilizando IA.",
+  "requestFramePermissions": []
+}
